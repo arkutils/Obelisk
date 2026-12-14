@@ -1,5 +1,5 @@
 {
-	"version": "1793699549.26477280",
+	"version": "1794258603.27369476",
 	"format": "1.16-mod-remap",
 	"mod": {
 		"id": "971318",
@@ -496,19 +496,11 @@
 				"/Game/Genesis/Dinos/BiomeVariants/Snow_Otter/Snow_Otter_Character_BP.Snow_Otter_Character_BP_C",
 				"/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP.Otter_Character_BP_C",
 				"/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP_Aberrant.Otter_Character_BP_Aberrant_C",
-				"/Z-AbberationVariants/z_aberrant_otter/Z_Ab_Otter_Character_BP.Z_Ab_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-aberrantotter/Z_Aberrant_Otter_Character_BP.Z_Aberrant_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-ferretotter/Z_FerretOtter_Character_BP.Z_FerretOtter_Character_BP_C",
 				"/Z-DinoVariants/z-otter/Z_Otter_Character_BP.Z_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-spottedotter/Z_SpottedOtter_Character_BP.Z_SpottedOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-cupidotter/Z_CupidOtter_Character_BP.Z_CupidOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-pandaotter/Z_PandaOtter_Character_BP.Z_PandaOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-redpandaotter/Z_RedPandaOtter_Character_BP.Z_RedPandaOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-tigerotter/Z_TigerOtter_Character_BP.Z_TigerOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z_aberrantotter/Z_Aberrant_Otter_Character_BP_ASA.Z_Aberrant_Otter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_ferretotter/Z_FerretOtter_Character_BP_ASA.Z_FerretOtter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_otter/Z_Otter_Character_BP_ASA.Z_Otter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_spottedotter/Z_SpottedOtter_Character_BP_ASA.Z_SpottedOtter_Character_BP_ASA_C"
+				"/Z-DinoVariants/z-starrynightotter/Z_Starry_Night_Otter_BP.Z_Starry_Night_Otter_BP_C"
 			],
 			"taming": {
 				"nonViolent": true,
@@ -2322,7 +2314,7 @@
 		},
 		{
 			"blueprintPath": "/Z-DinoVariants/z-deinosuchus/Z_Ab_Deinosuchus_Character_BP.Z_Ab_Deinosuchus_Character_BP",
-			"name": "Z-Deinosuchus",
+			"name": "Z-Aberrant Deinosuchus",
 			"fullStatsRaw": [
 				[ 1000, 0.2, 0.27, 0.5, 0 ],
 				[ 300, 0.1, 0.1, 0, 0 ],
@@ -2354,10 +2346,11 @@
 			],
 			"taming": {
 				"nonViolent": true,
-				"violent": false,
+				"violent": true,
 				"tamingIneffectiveness": 1.25,
 				"affinityNeeded0": 5000,
 				"affinityIncreasePL": 160,
+				"torporDepletionPS0": 0.3,
 				"wakeAffinityMult": 1.6,
 				"wakeFoodDeplMult": 2,
 				"foodConsumptionBase": 0.01,
@@ -3950,7 +3943,7 @@
 			"regionIntensities": [ 5.0, 2.0, 1.0, 2.0, 3.0, 2.0 ]
 		},
 		{
-			"blueprintPath": "/Z-DinoVariants/z-equus/Z_Equus_Character_BP.Z_Equus_Character_BP",
+			"blueprintPath": "/Z-DinoVariants/z-equus/Z_Equus_Character_BP_ASA.Z_Equus_Character_BP_ASA",
 			"name": "Z-Equus",
 			"fullStatsRaw": [
 				[ 240, 0.2, 0.27, 0.5, 0 ],
@@ -3975,7 +3968,11 @@
 			},
 			"matesWith": [
 				"/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP.Equus_Character_BP_C",
-				"/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP_Aberrant.Equus_Character_BP_Aberrant_C"
+				"/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP_Aberrant.Equus_Character_BP_Aberrant_C",
+				"/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP_Unicorn.Equus_Character_BP_Unicorn_C",
+				"/Z-DinoVariants/z-equus/Z_Equus_Character_BP_ASA.Z_Equus_Character_BP_ASA_C",
+				"/Z-DinoVariants/z-equus/Z_Splashed_Equus_Character_BP_ASA.Z_Splashed_Equus_Character_BP_ASA_C",
+				"/Z-DinoVariants/z-galaxyunicorn/Z_GalaxyUnicorn_Character_BP.Z_GalaxyUnicorn_Character_BP_C"
 			],
 			"taming": {
 				"nonViolent": true,
@@ -3991,24 +3988,151 @@
 			},
 			"boneDamageAdjusters": {
 				"c_jaw": 2,
-				"c_head": 2
+				"c_neck3": 2
 			},
 			"displayedStats": 927,
 			"skipWildLevelStats": 512,
-			"patterns": {
-				"selectRegion": 3,
-				"count": 3
-			},
 			"colors": [
 				null,
-				null,
-				null,
-				null,
+				{
+					"name": "Spots",
+					"colors": [
+						"NearBlack",
+						"ActualBlack",
+						"DarkWarmGray",
+						"Dino Dark Orange",
+						"Brown",
+						"Black",
+						"LightAutumn",
+						"BigFoot0",
+						"BigFoot5",
+						"DragonBase0",
+						"DragonBase1",
+						"None"
+					]
+				},
+				{
+					"name": "Hooves",
+					"colors": [ "NearBlack", "ActualBlack" ]
+				},
+				{
+					"name": "Main body",
+					"colors": [
+						"NearWhite",
+						"White",
+						"Dino Albino",
+						"LightWarmGray",
+						"Light Grey",
+						"BigFoot4",
+						"BigFoot0",
+						"BigFoot5",
+						"WolfFur"
+					]
+				},
 				{
 					"name": "Unknown",
 					"colors": null
 				},
+				{
+					"name": "Unknown",
+					"colors": null
+				}
+			]
+		},
+		{
+			"blueprintPath": "/Z-DinoVariants/z-equus/Z_Splashed_Equus_Character_BP_ASA.Z_Splashed_Equus_Character_BP_ASA",
+			"name": "Z- Splashed Equus",
+			"fullStatsRaw": [
+				[ 240, 0.2, 0.27, 0.5, 0 ],
+				[ 560, 0.1, 0.1, 0, 0 ],
+				[ 420, 0.06, 0, 0.5, 0 ],
+				[ 150, 0.1, 0.1, 0, 0 ],
+				[ 1500, 0.1, 0.1, 0, 0 ],
+				null,
+				null,
+				[ 350, 0.02, 0.04, 0, 0 ],
+				[ 1, 0.05, 0.1, 0.5, 0.4 ],
+				[ 1, 0, 0.0175, 0.2, 0 ],
+				null,
 				null
+			],
+			"breeding": {
+				"gestationTime": 28571.4286,
+				"incubationTime": 0,
+				"maturationTime": 166666.667,
+				"matingCooldownMin": 64800,
+				"matingCooldownMax": 172800
+			},
+			"matesWith": [
+				"/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP.Equus_Character_BP_C",
+				"/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP_Aberrant.Equus_Character_BP_Aberrant_C",
+				"/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP_Unicorn.Equus_Character_BP_Unicorn_C",
+				"/Z-DinoVariants/z-equus/Z_Equus_Character_BP_ASA.Z_Equus_Character_BP_ASA_C",
+				"/Z-DinoVariants/z-equus/Z_Splashed_Equus_Character_BP_ASA.Z_Splashed_Equus_Character_BP_ASA_C",
+				"/Z-DinoVariants/z-galaxyunicorn/Z_GalaxyUnicorn_Character_BP.Z_GalaxyUnicorn_Character_BP_C"
+			],
+			"taming": {
+				"nonViolent": true,
+				"violent": false,
+				"tamingIneffectiveness": 0.4,
+				"affinityNeeded0": 3600,
+				"affinityIncreasePL": 180,
+				"wakeAffinityMult": 1.6,
+				"wakeFoodDeplMult": 2,
+				"foodConsumptionBase": 0.001929,
+				"foodConsumptionMult": 432.0028,
+				"babyFoodConsumptionMult": 510
+			},
+			"boneDamageAdjusters": {
+				"c_jaw": 2,
+				"c_neck3": 2
+			},
+			"displayedStats": 927,
+			"skipWildLevelStats": 512,
+			"colors": [
+				null,
+				{
+					"name": "Markings",
+					"colors": [ "Dino Albino" ]
+				},
+				{
+					"name": "Hooves",
+					"colors": [ "NearBlack", "ActualBlack" ]
+				},
+				{
+					"name": "Main body",
+					"colors": [
+						"NearBlack",
+						"ActualBlack",
+						"DarkWarmGray",
+						"Dino Dark Orange",
+						"Brown",
+						"Black",
+						"LightAutumn",
+						"BigFoot0",
+						"BigFoot5",
+						"DragonBase0",
+						"DragonBase1",
+						"Dino Albino",
+						"Dino Dark Brown",
+						"WolfFur",
+						"DarkWolfFur",
+						"Light Grey",
+						"Dark Grey",
+						"Dino Light Brown",
+						"Dino Medium Brown",
+						"Sand Coloring",
+						"Parchment Coloring"
+					]
+				},
+				{
+					"name": "Unknown",
+					"colors": null
+				},
+				{
+					"name": "Unknown",
+					"colors": null
+				}
 			]
 		},
 		{
@@ -4322,19 +4446,11 @@
 				"/Game/Genesis/Dinos/BiomeVariants/Snow_Otter/Snow_Otter_Character_BP.Snow_Otter_Character_BP_C",
 				"/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP.Otter_Character_BP_C",
 				"/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP_Aberrant.Otter_Character_BP_Aberrant_C",
-				"/Z-AbberationVariants/z_aberrant_otter/Z_Ab_Otter_Character_BP.Z_Ab_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-aberrantotter/Z_Aberrant_Otter_Character_BP.Z_Aberrant_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-ferretotter/Z_FerretOtter_Character_BP.Z_FerretOtter_Character_BP_C",
 				"/Z-DinoVariants/z-otter/Z_Otter_Character_BP.Z_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-spottedotter/Z_SpottedOtter_Character_BP.Z_SpottedOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-cupidotter/Z_CupidOtter_Character_BP.Z_CupidOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-pandaotter/Z_PandaOtter_Character_BP.Z_PandaOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-redpandaotter/Z_RedPandaOtter_Character_BP.Z_RedPandaOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-tigerotter/Z_TigerOtter_Character_BP.Z_TigerOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z_aberrantotter/Z_Aberrant_Otter_Character_BP_ASA.Z_Aberrant_Otter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_ferretotter/Z_FerretOtter_Character_BP_ASA.Z_FerretOtter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_otter/Z_Otter_Character_BP_ASA.Z_Otter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_spottedotter/Z_SpottedOtter_Character_BP_ASA.Z_SpottedOtter_Character_BP_ASA_C"
+				"/Z-DinoVariants/z-starrynightotter/Z_Starry_Night_Otter_BP.Z_Starry_Night_Otter_BP_C"
 			],
 			"taming": {
 				"nonViolent": true,
@@ -4691,7 +4807,14 @@
 				"matingCooldownMin": 64800,
 				"matingCooldownMax": 172800
 			},
-			"matesWith": [ "/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP_Unicorn.Equus_Character_BP_Unicorn_C" ],
+			"matesWith": [
+				"/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP.Equus_Character_BP_C",
+				"/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP_Aberrant.Equus_Character_BP_Aberrant_C",
+				"/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP_Unicorn.Equus_Character_BP_Unicorn_C",
+				"/Z-DinoVariants/z-equus/Z_Equus_Character_BP_ASA.Z_Equus_Character_BP_ASA_C",
+				"/Z-DinoVariants/z-equus/Z_Splashed_Equus_Character_BP_ASA.Z_Splashed_Equus_Character_BP_ASA_C",
+				"/Z-DinoVariants/z-galaxyunicorn/Z_GalaxyUnicorn_Character_BP.Z_GalaxyUnicorn_Character_BP_C"
+			],
 			"taming": {
 				"nonViolent": true,
 				"violent": false,
@@ -4731,7 +4854,10 @@
 						"NearWhite"
 					]
 				},
-				null,
+				{
+					"name": "Hooves",
+					"colors": []
+				},
 				{
 					"name": "Unknown",
 					"colors": [
@@ -6197,206 +6323,6 @@
 			]
 		},
 		{
-			"blueprintPath": "/Z-DinoVariants/z-kapro/Z_Aberrant_Kaprosuchus_Character_BP.Z_Aberrant_Kaprosuchus_Character_BP",
-			"name": "Z-Aberrant Kaprosuchus",
-			"variants": [ "Aberrant" ],
-			"fullStatsRaw": [
-				[ 200, 0.2, 0.27, 0.5, 0 ],
-				[ 350, 0.1, 0.1, 0, 0 ],
-				[ 200, 0.06, 0, 0.5, 0 ],
-				[ 150, 0.1, 0.1, 0, 0 ],
-				[ 1200, 0.1, 0.1, 0, 0 ],
-				null,
-				null,
-				[ 140, 0.02, 0.04, 0, 0 ],
-				[ 1, 0.05, 0.1, 0.5, 0.4 ],
-				[ 1, 0, 0.01, 0.2, 0 ],
-				null,
-				null
-			],
-			"breeding": {
-				"gestationTime": 0,
-				"incubationTime": 7199.42405,
-				"eggTempMin": 29,
-				"eggTempMax": 35,
-				"maturationTime": 133333.333,
-				"matingCooldownMin": 64800,
-				"matingCooldownMax": 172800
-			},
-			"matesWith": [
-				"/Game/PrimalEarth/Dinos/Kaprosuchus/Kaprosuchus_Character_BP.Kaprosuchus_Character_BP_C",
-				"/Z-DinoVariants/z-kapro/Z_Kaprosuchus_Character_BP.Z_Kaprosuchus_Character_BP_C"
-			],
-			"taming": {
-				"nonViolent": false,
-				"violent": true,
-				"tamingIneffectiveness": 2.5,
-				"affinityNeeded0": 2000,
-				"affinityIncreasePL": 75,
-				"torporDepletionPS0": 0.3,
-				"foodConsumptionBase": 0.001543,
-				"foodConsumptionMult": 648.0881,
-				"babyFoodConsumptionMult": 510
-			},
-			"boneDamageAdjusters": {
-				"c_neck3": 1.5,
-				"c_jaw": 1.5
-			},
-			"displayedStats": 919,
-			"skipWildLevelStats": 520,
-			"colors": [
-				{
-					"name": "Body",
-					"colors": [
-						"Dino Light Orange",
-						"Dino Dark Orange",
-						"Dino Light Yellow",
-						"Dino Dark Yellow",
-						"Dino Light Green",
-						"Dino Medium Green",
-						"Dino Light Blue",
-						"Dino Dark Blue",
-						"Dino Light Purple",
-						"Dino Light Brown",
-						"Dino Medium Brown",
-						"Dino Dark Brown",
-						"Light Grey",
-						"Dino Darker Grey",
-						"Dino Albino",
-						"BigFoot0",
-						"BigFoot4",
-						"BigFoot5",
-						"WolfFur",
-						"DarkWolfFur",
-						"DragonBase0",
-						"DragonBase1",
-						"DragonGreen0",
-						"DragonGreen1",
-						"DragonGreen2",
-						"DragonGreen3",
-						"WyvernPurple0",
-						"WyvernPurple1",
-						"WyvernBlue0",
-						"WyvernBlue1",
-						"NearBlack",
-						"DarkTurquoise",
-						"GreenSlate",
-						"Sage",
-						"DarkWarmGray",
-						"MediumWarmGray",
-						"LightWarmGray",
-						"DarkCement",
-						"LightCement",
-						"LightAutumn",
-						"MidnightBlue",
-						"DarkBlue",
-						"BlackSands",
-						"Cammo",
-						"DryMoss",
-						"Custard"
-					]
-				},
-				{
-					"name": "Top fins",
-					"colors": [
-						"Dino Dark Green",
-						"Dino Dark Blue",
-						"Dino Medium Brown",
-						"Dino Dark Brown",
-						"Dino Darker Grey",
-						"DarkWolfFur",
-						"DragonBase0",
-						"DragonGreen0",
-						"DragonGreen3",
-						"WyvernPurple0",
-						"WyvernBlue0",
-						"WyvernBlue1",
-						"NearBlack",
-						"GreenSlate",
-						"Sage",
-						"DarkWarmGray",
-						"MediumWarmGray",
-						"DarkCement",
-						"MidnightBlue",
-						"BlackSands",
-						"Cammo",
-						"DryMoss"
-					]
-				},
-				null,
-				null,
-				{
-					"name": "Top scales",
-					"colors": [
-						"Dino Dark Orange",
-						"Dino Dark Green",
-						"Dino Dark Blue",
-						"Dino Medium Brown",
-						"Dino Dark Brown",
-						"Dino Darker Grey",
-						"DarkWolfFur",
-						"DragonBase0",
-						"DragonGreen0",
-						"DragonGreen3",
-						"WyvernPurple0",
-						"WyvernBlue0",
-						"WyvernBlue1",
-						"NearBlack",
-						"DarkTurquoise",
-						"GreenSlate",
-						"Sage",
-						"DarkWarmGray",
-						"MediumWarmGray",
-						"DarkCement",
-						"MidnightBlue",
-						"BlackSands",
-						"PineGreen",
-						"SpruceGreen",
-						"Cammo",
-						"DryMoss"
-					]
-				},
-				{
-					"name": "Underbelly",
-					"colors": [
-						"Dino Light Orange",
-						"Dino Light Yellow",
-						"Dino Dark Yellow",
-						"Dino Light Green",
-						"Dino Medium Green",
-						"Dino Light Blue",
-						"Dino Light Purple",
-						"Dino Light Brown",
-						"Dino Medium Brown",
-						"Light Grey",
-						"Dino Albino",
-						"BigFoot0",
-						"BigFoot4",
-						"BigFoot5",
-						"WolfFur",
-						"DarkWolfFur",
-						"DragonBase0",
-						"DragonBase1",
-						"DragonGreen0",
-						"DragonGreen1",
-						"DragonGreen2",
-						"DragonGreen3",
-						"WyvernPurple0",
-						"WyvernPurple1",
-						"WyvernBlue0",
-						"LightWarmGray",
-						"LightCement",
-						"Peach",
-						"Glacial",
-						"DryMoss",
-						"Custard",
-						"Cream"
-					]
-				}
-			],
-			"regionIntensities": [ 0.6, 1.0, 1.0, 0.4, 0.6, 1.0 ]
-		},
-		{
 			"blueprintPath": "/Z-DinoVariants/z-kapro/Z_Kaprosuchus_Character_BP.Z_Kaprosuchus_Character_BP",
 			"name": "Z-Kaprosuchus",
 			"fullStatsRaw": [
@@ -7111,19 +7037,11 @@
 				"/Game/Genesis/Dinos/BiomeVariants/Snow_Otter/Snow_Otter_Character_BP.Snow_Otter_Character_BP_C",
 				"/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP.Otter_Character_BP_C",
 				"/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP_Aberrant.Otter_Character_BP_Aberrant_C",
-				"/Z-AbberationVariants/z_aberrant_otter/Z_Ab_Otter_Character_BP.Z_Ab_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-aberrantotter/Z_Aberrant_Otter_Character_BP.Z_Aberrant_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-ferretotter/Z_FerretOtter_Character_BP.Z_FerretOtter_Character_BP_C",
 				"/Z-DinoVariants/z-otter/Z_Otter_Character_BP.Z_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-spottedotter/Z_SpottedOtter_Character_BP.Z_SpottedOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-cupidotter/Z_CupidOtter_Character_BP.Z_CupidOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-pandaotter/Z_PandaOtter_Character_BP.Z_PandaOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-redpandaotter/Z_RedPandaOtter_Character_BP.Z_RedPandaOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-tigerotter/Z_TigerOtter_Character_BP.Z_TigerOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z_aberrantotter/Z_Aberrant_Otter_Character_BP_ASA.Z_Aberrant_Otter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_ferretotter/Z_FerretOtter_Character_BP_ASA.Z_FerretOtter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_otter/Z_Otter_Character_BP_ASA.Z_Otter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_spottedotter/Z_SpottedOtter_Character_BP_ASA.Z_SpottedOtter_Character_BP_ASA_C"
+				"/Z-DinoVariants/z-starrynightotter/Z_Starry_Night_Otter_BP.Z_Starry_Night_Otter_BP_C"
 			],
 			"taming": {
 				"nonViolent": true,
@@ -7396,218 +7314,70 @@
 			"skipWildLevelStats": 512,
 			"colors": [
 				{
-					"name": "Main",
+					"name": "Red- stripes",
 					"colors": [
-						"BigFoot0",
-						"Light Grey",
+						"NearBlack",
+						"DarkWarmGray",
 						"Black",
-						"Dino Light Purple",
-						"DarkWolfFur",
-						"Dark Grey",
-						"Dino Light Brown",
-						"Dino Medium Brown",
-						"Dino Albino",
-						"BigFoot4",
-						"BigFoot5",
-						"WolfFur",
-						"NearWhite",
-						"NearBlack",
-						"DarkWarmGray",
-						"MediumWarmGray",
-						"LightWarmGray",
-						"Dino Dark Yellow",
-						"DragonBase0",
-						"DragonGreen0",
-						"DragonGreen2",
-						"WyvernBlue1",
-						"GreenSlate",
-						"Sage",
-						"DarkCement",
-						"BurntSienna",
-						"BlackSands",
-						"Cammo",
-						"DryMoss",
-						"Cream",
-						"WyvernBlue0",
-						"WyvernBlue1",
-						"PowderBlue"
-					]
-				},
-				{
-					"name": "Accents",
-					"colors": [
-						"BigFoot0",
-						"Light Grey",
-						"Dino Light Blue",
-						"Dino Light Purple",
-						"DarkWolfFur",
-						"Dark Grey",
-						"Dino Light Brown",
-						"Dino Medium Brown",
-						"Dino Albino",
-						"BigFoot4",
-						"BigFoot5",
-						"WolfFur",
-						"NearWhite",
-						"NearBlack",
-						"DarkWarmGray",
-						"MediumWarmGray",
-						"LightWarmGray",
-						"Glacial",
-						"Dino Light Orange",
-						"Dino Light Green",
-						"DragonBase1",
-						"DragonGreen3",
-						"WyvernPurple1",
-						"LightPink",
-						"BurntSienna",
-						"Peach",
-						"LightAutumn",
-						"Mustard",
-						"Lavender",
-						"PowderBlue",
-						"Custard",
-						"Cream"
-					]
-				},
-				{
-					"name": "Stripes",
-					"colors": [
-						"BigFoot0",
-						"Light Grey",
-						"Dino Light Blue",
-						"Dino Light Purple",
-						"DarkWolfFur",
-						"Dino Light Brown",
-						"Dino Albino",
-						"BigFoot4",
-						"BigFoot5",
-						"WolfFur",
-						"NearWhite",
-						"NearBlack",
-						"LightWarmGray",
-						"Glacial",
-						"Dino Light Orange",
-						"Dino Light Green",
-						"DragonBase1",
-						"DragonGreen3",
-						"WyvernPurple1",
-						"LightPink",
-						"BurntSienna",
-						"Peach",
-						"LightAutumn",
-						"Mustard",
-						"Lavender",
-						"PowderBlue",
-						"Custard",
-						"Cream",
 						"DragonFire",
+						"ActualBlack",
+						"MidnightBlue",
+						"Dino Dark Red"
+					]
+				},
+				{
+					"name": "Green under color before belly",
+					"colors": [
+						"Light Grey",
+						"Light Brown",
+						"Dark Grey",
+						"LightWarmGray",
+						"Dino Medium Brown",
+						"BigFoot0",
+						"BigFoot5",
+						"None",
 						"None"
 					]
 				},
 				{
-					"name": "Accent",
+					"name": "None",
+					"colors": null
+				},
+				{
+					"name": "Belly area to legs",
 					"colors": [
-						"BigFoot0",
-						"Light Grey",
-						"Dino Light Blue",
-						"Dino Light Purple",
-						"DarkWolfFur",
-						"Dark Grey",
-						"Dino Light Brown",
-						"Dino Medium Brown",
-						"Dino Albino",
 						"BigFoot4",
-						"BigFoot5",
 						"WolfFur",
-						"NearWhite",
-						"NearBlack",
-						"DarkWarmGray",
-						"MediumWarmGray",
+						"Dino Light Brown",
 						"LightWarmGray",
-						"Glacial",
-						"Dino Light Orange",
-						"Dino Light Green",
-						"DragonBase1",
-						"DragonGreen3",
-						"WyvernPurple1",
-						"LightPink",
-						"BurntSienna",
-						"Peach",
-						"LightAutumn",
-						"Mustard",
-						"Lavender",
-						"PowderBlue",
-						"Custard",
-						"Cream"
+						"Light Grey",
+						"NearWhite"
 					]
 				},
 				{
-					"name": "Belly",
+					"name": "Underneath the stripes on body",
 					"colors": [
-						"BigFoot0",
-						"Light Grey",
-						"Dino Light Purple",
-						"DarkWolfFur",
-						"Dark Grey",
-						"Dino Light Brown",
-						"Dino Albino",
-						"BigFoot4",
-						"BigFoot5",
-						"WolfFur",
-						"NearWhite",
-						"NearBlack",
 						"MediumWarmGray",
-						"LightWarmGray",
-						"Dino Dark Yellow",
-						"DragonBase0",
-						"DragonGreen0",
-						"DragonGreen2",
-						"WyvernBlue1",
-						"GreenSlate",
-						"Sage",
-						"BurntSienna",
-						"Cammo",
-						"DryMoss",
-						"Cream"
+						"Dark Grey",
+						"Dino Medium Brown",
+						"Dino Darker Grey",
+						"DarkWolfFur",
+						"None"
 					]
 				},
 				{
-					"name": "Back",
+					"name": "Claws",
 					"colors": [
-						"BigFoot0",
-						"Light Grey",
-						"Black",
-						"Dino Light Purple",
-						"DarkWolfFur",
-						"Dark Grey",
-						"Dino Light Brown",
-						"Dino Medium Brown",
-						"Dino Albino",
-						"BigFoot4",
-						"BigFoot5",
-						"WolfFur",
 						"NearWhite",
+						"Light Brown",
 						"NearBlack",
-						"DarkWarmGray",
-						"MediumWarmGray",
-						"LightWarmGray",
-						"Dino Dark Yellow",
-						"DragonBase0",
-						"DragonGreen0",
-						"DragonGreen2",
-						"WyvernBlue1",
-						"GreenSlate",
-						"Sage",
 						"DarkCement",
-						"BurntSienna",
-						"BlackSands",
-						"Cammo",
-						"DryMoss",
-						"Cream",
-						"WyvernBlue0",
-						"WyvernBlue1",
-						"PowderBlue"
+						"LightWarmGray",
+						"DarkWarmGray",
+						"MediumWarmGray",
+						"Dino Light Brown",
+						"Dino Medium Brown",
+						"BigFoot5"
 					]
 				}
 			]
@@ -9305,19 +9075,11 @@
 				"/Game/Genesis/Dinos/BiomeVariants/Snow_Otter/Snow_Otter_Character_BP.Snow_Otter_Character_BP_C",
 				"/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP.Otter_Character_BP_C",
 				"/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP_Aberrant.Otter_Character_BP_Aberrant_C",
-				"/Z-AbberationVariants/z_aberrant_otter/Z_Ab_Otter_Character_BP.Z_Ab_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-aberrantotter/Z_Aberrant_Otter_Character_BP.Z_Aberrant_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-ferretotter/Z_FerretOtter_Character_BP.Z_FerretOtter_Character_BP_C",
 				"/Z-DinoVariants/z-otter/Z_Otter_Character_BP.Z_Otter_Character_BP_C",
 				"/Z-DinoVariants/z-spottedotter/Z_SpottedOtter_Character_BP.Z_SpottedOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-cupidotter/Z_CupidOtter_Character_BP.Z_CupidOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-pandaotter/Z_PandaOtter_Character_BP.Z_PandaOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-redpandaotter/Z_RedPandaOtter_Character_BP.Z_RedPandaOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z-tigerotter/Z_TigerOtter_Character_BP.Z_TigerOtter_Character_BP_C",
-				"/Z-VariantsOtterAdditions/z_aberrantotter/Z_Aberrant_Otter_Character_BP_ASA.Z_Aberrant_Otter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_ferretotter/Z_FerretOtter_Character_BP_ASA.Z_FerretOtter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_otter/Z_Otter_Character_BP_ASA.Z_Otter_Character_BP_ASA_C",
-				"/Z-VariantsOtterAdditions/z_spottedotter/Z_SpottedOtter_Character_BP_ASA.Z_SpottedOtter_Character_BP_ASA_C"
+				"/Z-DinoVariants/z-starrynightotter/Z_Starry_Night_Otter_BP.Z_Starry_Night_Otter_BP_C"
 			],
 			"taming": {
 				"nonViolent": true,
@@ -9336,6 +9098,59 @@
 				"c_Jaw": 1.5
 			},
 			"TamedBaseHealthMultiplier": 1.1,
+			"displayedStats": 927,
+			"skipWildLevelStats": 512
+		},
+		{
+			"blueprintPath": "/Z-DinoVariants/z-starrynightotter/Z_Starry_Night_Otter_BP.Z_Starry_Night_Otter_BP",
+			"name": "Z- Starry Night Otter",
+			"fullStatsRaw": [
+				[ 40, 0.2, 0.27, 0.5, 0 ],
+				[ 180, 0.1, 0.1, 0, 0 ],
+				[ 350, 0.06, 0, 0.5, 0 ],
+				[ 600, 0.1, 0.1, 0, 0 ],
+				[ 400, 0.1, 0.1, 0, 0 ],
+				null,
+				null,
+				[ 30, 0.02, 0.04, 0, 0 ],
+				[ 1, 0.04, 0.1, 0.5, 0.4 ],
+				[ 1, 0, 0.01, 0.7, 0 ],
+				null,
+				null
+			],
+			"breeding": {
+				"gestationTime": 28571.4286,
+				"incubationTime": 0,
+				"maturationTime": 75757.5758,
+				"matingCooldownMin": 64800,
+				"matingCooldownMax": 142800
+			},
+			"matesWith": [
+				"/Game/Genesis/Dinos/BiomeVariants/Snow_Otter/Snow_Otter_Character_BP.Snow_Otter_Character_BP_C",
+				"/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP.Otter_Character_BP_C",
+				"/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP_Aberrant.Otter_Character_BP_Aberrant_C",
+				"/Z-DinoVariants/z-aberrantotter/Z_Aberrant_Otter_Character_BP.Z_Aberrant_Otter_Character_BP_C",
+				"/Z-DinoVariants/z-ferretotter/Z_FerretOtter_Character_BP.Z_FerretOtter_Character_BP_C",
+				"/Z-DinoVariants/z-otter/Z_Otter_Character_BP.Z_Otter_Character_BP_C",
+				"/Z-DinoVariants/z-spottedotter/Z_SpottedOtter_Character_BP.Z_SpottedOtter_Character_BP_C",
+				"/Z-DinoVariants/z-starrynightotter/Z_Starry_Night_Otter_BP.Z_Starry_Night_Otter_BP_C"
+			],
+			"taming": {
+				"nonViolent": true,
+				"violent": false,
+				"tamingIneffectiveness": 8.333333,
+				"affinityNeeded0": 1200,
+				"affinityIncreasePL": 25,
+				"wakeAffinityMult": 1.6,
+				"wakeFoodDeplMult": 2,
+				"foodConsumptionBase": 0.002314,
+				"foodConsumptionMult": 160.0563,
+				"babyFoodConsumptionMult": 510
+			},
+			"boneDamageAdjusters": {
+				"c_Head": 1.5,
+				"c_Jaw": 1.5
+			},
 			"displayedStats": 927,
 			"skipWildLevelStats": 512
 		},
